@@ -5,7 +5,7 @@ resources:
   - ingress.yml
   - frontend/deployment.yml
   - frontend/service.yml
-  - backend/secret-store.yml
-  - backend/external-secret.yml
+  - backend/secret.yml
+  - backend/ex-secret.yml
   - backend/deployment.yml
   - backend/service.yml
